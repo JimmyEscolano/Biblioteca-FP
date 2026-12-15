@@ -41,6 +41,17 @@ public class Biblioteca {
         return true;
     }
 
+    public List<Libro> listarPrestados() {
+        List<Libro> prestados = new ArrayList<>();
+
+        for (Libro libro : libros.values()) {
+            if (!libro.disponible()) {
+                prestados.add(libro);
+            }
+        }
+        return prestados;
+    }
+
     private static String validar(String texto) {
         if (texto == null || texto.isBlank()) {
             throw new IllegalArgumentException("El texto no puede estar vacío.");

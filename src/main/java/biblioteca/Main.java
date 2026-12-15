@@ -11,7 +11,7 @@ public class Main {
         try (Scanner entrada = new Scanner(System.in)) {
             while (true) {
                 System.out.println("\n=== Biblioteca-FP v1.0 ===");
-                System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n0. Salir");
+                System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n7. Listar préstamos\n0. Salir");
                 System.out.print("Opción: ");
                 if (!entrada.hasNextLine()) return;
                 String opcion = entrada.nextLine().strip();
@@ -42,6 +42,16 @@ public class Main {
                         case "5" -> {
                             int id = Integer.parseInt(leer(entrada, "ID: "));
                             System.out.println(biblioteca.eliminar(id) ? "Libro eliminado." : "Libro inexistente o prestado.");
+                        }
+                        case "7" -> {
+                            if (biblioteca.listarPrestados().isEmpty()) {
+                            System.out.println("No hay préstamos activos.");
+                            }
+
+                            for (Libro libro : biblioteca.listarPrestados()) {
+                                System.out.printf("%d | %s | Prestado a %s%n",
+                                libro.id(), libro.titulo(), libro.prestatario());
+                            }
                         }
                         case "0" -> { System.out.println("Hasta pronto."); return; }
                         default -> System.out.println("Opción no válida.");
