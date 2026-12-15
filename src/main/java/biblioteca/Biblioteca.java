@@ -41,6 +41,20 @@ public class Biblioteca {
         return true;
     }
 
+    public List<Libro> buscar(String texto) {
+    List<Libro> resultados = new ArrayList<>();
+    texto = texto.toLowerCase();
+
+    for (Libro libro : libros.values()) {
+        if (libro.titulo().toLowerCase().contains(texto)
+                || libro.autor().toLowerCase().contains(texto)) {
+            resultados.add(libro);
+        }
+    }
+
+    return resultados;
+    }
+
     private static String validar(String texto) {
         if (texto == null || texto.isBlank()) {
             throw new IllegalArgumentException("El texto no puede estar vacío.");
