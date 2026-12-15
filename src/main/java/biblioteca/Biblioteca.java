@@ -1,5 +1,7 @@
 package biblioteca;
 
+import java.io.FileWriter;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -39,6 +41,22 @@ public class Biblioteca {
         if (libro == null || !libro.disponible()) return false;
         libros.remove(id);
         return true;
+    }
+
+    public void exportar(String archivo) throws IOException {
+        try (FileWriter writer = new FileWriter(archivo)) {
+            writer.write("ID;Titulo;Autor;Estado\n");
+
+            for (Libro libro : libros.values()) {
+                String estado = libro.disponible()
+                    ? "Disponible" : "Prestado";
+
+                writer.write(libro.id() + ";"
+                    + libro.titulo() + ";"
+                    + libro.autor() + ";"
+                    + estado + "\n");
+            }
+        }
     }
 
     private static String validar(String texto) {
