@@ -17,4 +17,13 @@ Ejecutar las pruebas automatizadas indicadas en el README principal. No requiere
 | T09 | Introducir título vacío | Alta rechazada. |
 | T10 | Salir y reiniciar | Se restaura el catálogo inicial (no hay persistencia). |
 
+## v1.3 — Exportación del catálogo
+
+| ID | Acción | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|---|
+| T19 | Exportar el catálogo | Se genera el archivo catalogo.csv. | Pendiente | Pendiente |
+| T20 | Comprobar la cabecera del CSV | Contiene ID, título, autor y estado. | Pendiente | Pendiente |
+| T21 | Comprobar los libros exportados | Aparecen los títulos y autores. | Pendiente | Pendiente |
+| T22 | Comprobar el estado de los libros | Aparece su estado correspondiente. | Pendiente | Pendiente |
+
 Para cada nueva Milestone, añadir casos de prueba y registrar resultados esperados, obtenidos y PASS/FAIL.
