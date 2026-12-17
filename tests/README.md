@@ -26,4 +26,7 @@ Ejecutar las pruebas automatizadas indicadas en el README principal. No requiere
 | T13 | Buscar en mayúsculas | Se encuentran las coincidencias. | Pendiente | Pendiente |
 | T14 | Buscar un libro inexistente | No se encuentran resultados. | Pendiente | Pendiente |
 
+| T15 | Buscar en minuscula | Se encuentran las coincidencias. | Pendiente | Pendiente |
+| T16 | Buscar un libro | Se encuentran resultados. | Pendiente | Pendiente |
+
 Para cada nueva Milestone, añadir casos de prueba y registrar resultados esperados, obtenidos y PASS/FAIL.
