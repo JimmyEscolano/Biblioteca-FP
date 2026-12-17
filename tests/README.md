@@ -26,4 +26,7 @@ Ejecutar las pruebas automatizadas indicadas en el README principal. No requiere
 | T17 | Consultar préstamos activos | Aparece el nombre del prestatario. | Pendiente | Pendiente |
 | T18 | Devolver un libro y listar préstamos | El libro desaparece del listado. | Pendiente | Pendiente |
 
+| T19 | Consultar préstamos inactivos | No aparece el nombre del prestatario. | Pendiente | Pendiente |
+| T20 | Devolver un libro | El libro desaparece del listado. | Pendiente | Pendiente |
+
 Para cada nueva Milestone, añadir casos de prueba y registrar resultados esperados, obtenidos y PASS/FAIL.
