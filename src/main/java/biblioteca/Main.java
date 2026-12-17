@@ -47,6 +47,7 @@ public class Main {
                             try {
                                 biblioteca.exportar("catalogo.csv");
                                 System.out.println("Catálogo exportado correctamente.");
+                                System.out.println("Libros exportados: " + biblioteca.listar().size());
                             } catch (java.io.IOException ex) {
                                 System.out.println("Error al exportar el catálogo.");
                             }
