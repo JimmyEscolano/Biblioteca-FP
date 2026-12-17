@@ -46,6 +46,8 @@ public class Main {
                         case "7" -> {
                             if (biblioteca.listarPrestados().isEmpty()) {
                             System.out.println("No hay préstamos activos.");
+                            System.out.println("Total de préstamos activos: "
+                            + biblioteca.listarPrestados().size());
                             }
 
                             for (Libro libro : biblioteca.listarPrestados()) {
