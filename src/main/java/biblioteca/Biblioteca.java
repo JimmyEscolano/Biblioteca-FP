@@ -43,7 +43,8 @@ public class Biblioteca {
 
     public List<Libro> buscar(String texto) {
     List<Libro> resultados = new ArrayList<>();
-    texto = texto.toLowerCase();
+    texto = texto.strip().toLowerCase();
+        if (texto.isEmpty()) return resultados;
 
     for (Libro libro : libros.values()) {
         if (libro.titulo().toLowerCase().contains(texto)
