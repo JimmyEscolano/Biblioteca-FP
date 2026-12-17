@@ -11,6 +11,7 @@ public class Main {
         try (Scanner entrada = new Scanner(System.in)) {
             while (true) {
                 System.out.println("\n=== Biblioteca-FP v1.0 ===");
+                System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n8. Exportar catálogo\n0. Salir");
                 System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n7. Listar préstamos\n0. Salir");
                 System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n6. Buscar libro\n0. Salir");
                 System.out.print("Opción: ");
@@ -44,6 +45,13 @@ public class Main {
                             int id = Integer.parseInt(leer(entrada, "ID: "));
                             System.out.println(biblioteca.eliminar(id) ? "Libro eliminado." : "Libro inexistente o prestado.");
                         }
+                        case "8" -> {
+                            try {
+                                biblioteca.exportar("catalogo.csv");
+                                System.out.println("Catálogo exportado correctamente.");
+                                System.out.println("Libros exportados: " + biblioteca.listar().size());
+                            } catch (java.io.IOException ex) {
+                                System.out.println("Error al exportar el catálogo.");
                         case "7" -> {
                             if (biblioteca.listarPrestados().isEmpty()) {
                             System.out.println("No hay préstamos activos.");
