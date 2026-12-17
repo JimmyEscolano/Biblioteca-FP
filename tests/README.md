@@ -17,6 +17,17 @@ Ejecutar las pruebas automatizadas indicadas en el README principal. No requiere
 | T09 | Introducir título vacío | Alta rechazada. |
 | T10 | Salir y reiniciar | Se restaura el catálogo inicial (no hay persistencia). |
 
+## v1.2 — Préstamos y devoluciones
+
+| ID | Acción | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|---|
+| T15 | Listar préstamos sin libros prestados | No hay préstamos activos. | Pendiente | Pendiente |
+| T16 | Prestar un libro y listar préstamos | Aparece el libro prestado. | Pendiente | Pendiente |
+| T17 | Consultar préstamos activos | Aparece el nombre del prestatario. | Pendiente | Pendiente |
+| T18 | Devolver un libro y listar préstamos | El libro desaparece del listado. | Pendiente | Pendiente |
+
+| T19 | Consultar préstamos inactivos | No aparece el nombre del prestatario. | Pendiente | Pendiente |
+| T20 | Devolver un libro | El libro desaparece del listado. | Pendiente | Pendiente |
 ## v1.1 — Búsqueda por título o autor
 
 | ID | Acción | Resultado esperado | Resultado obtenido | Estado |
