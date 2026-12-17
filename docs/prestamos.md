@@ -11,3 +11,7 @@ y sus respectivos prestatarios.
 
 Los préstamos se registran mediante el ID del libro.
 No se permite eliminar un libro mientras esté prestado.
+
+Los campos del CSV se separan mediante punto y coma.
+Cada exportación sobrescribe el archivo anterior.
+No se permite eliminar un libro mientras esté prestado.
