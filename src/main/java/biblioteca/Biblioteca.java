@@ -50,6 +50,19 @@ public class Biblioteca {
             }
         }
         return prestados;
+    public List<Libro> buscar(String texto) {
+    List<Libro> resultados = new ArrayList<>();
+    texto = texto.strip().toLowerCase();
+        if (texto.isEmpty()) return resultados;
+
+    for (Libro libro : libros.values()) {
+        if (libro.titulo().toLowerCase().contains(texto)
+                || libro.autor().toLowerCase().contains(texto)) {
+            resultados.add(libro);
+        }
+    }
+
+    return resultados;
     }
 
     private static String validar(String texto) {
