@@ -12,6 +12,8 @@ public class Main {
             while (true) {
                 System.out.println("\n=== Biblioteca-FP v1.0 ===");
                 System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n8. Exportar catálogo\n0. Salir");
+                System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n7. Listar préstamos\n0. Salir");
+                System.out.println("1. Listar libros\n2. Añadir libro\n3. Prestar libro\n4. Devolver libro\n5. Eliminar libro\n6. Buscar libro\n0. Salir");
                 System.out.print("Opción: ");
                 if (!entrada.hasNextLine()) return;
                 String opcion = entrada.nextLine().strip();
@@ -47,8 +49,29 @@ public class Main {
                             try {
                                 biblioteca.exportar("catalogo.csv");
                                 System.out.println("Catálogo exportado correctamente.");
+                                System.out.println("Libros exportados: " + biblioteca.listar().size());
                             } catch (java.io.IOException ex) {
                                 System.out.println("Error al exportar el catálogo.");
+                        case "7" -> {
+                            if (biblioteca.listarPrestados().isEmpty()) {
+                            System.out.println("No hay préstamos activos.");
+                            System.out.println("Total de préstamos activos: "
+                            + biblioteca.listarPrestados().size());
+                            }
+
+                            for (Libro libro : biblioteca.listarPrestados()) {
+                                System.out.printf("%d | %s | Prestado a %s%n",
+                                libro.id(), libro.titulo(), libro.prestatario());
+                        case "6" -> {
+                            String texto = leer(entrada, "Título o autor: ");
+
+                            if (biblioteca.buscar(texto).isEmpty()) {
+                            System.out.println("No se encontraron libros.");
+                            }
+
+                            for (Libro libro : biblioteca.buscar(texto)) {
+                                System.out.printf("%d | %s | %s%n",
+                                libro.id(), libro.titulo(), libro.autor());
                             }
                         }
                         case "0" -> { System.out.println("Hasta pronto."); return; }
