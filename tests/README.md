@@ -26,4 +26,7 @@ Ejecutar las pruebas automatizadas indicadas en el README principal. No requiere
 | T21 | Comprobar los libros exportados | Aparecen los títulos y autores. | Pendiente | Pendiente |
 | T22 | Comprobar el estado de los libros | Aparece su estado correspondiente. | Pendiente | Pendiente |
 
+| T23 | Comprobar los libros no exportados | Aparecen los títulos y autores no exportados. | Pendiente | Pendiente |
+| T24 | Comprobar el estado de los libros en buen estado | Aparecen los que estan en buen estado correspondiente. | Pendiente | Pendiente |
+
 Para cada nueva Milestone, añadir casos de prueba y registrar resultados esperados, obtenidos y PASS/FAIL.
