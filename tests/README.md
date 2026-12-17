@@ -28,5 +28,16 @@ Ejecutar las pruebas automatizadas indicadas en el README principal. No requiere
 
 | T19 | Consultar préstamos inactivos | No aparece el nombre del prestatario. | Pendiente | Pendiente |
 | T20 | Devolver un libro | El libro desaparece del listado. | Pendiente | Pendiente |
+## v1.1 — Búsqueda por título o autor
+
+| ID | Acción | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|---|
+| T11 | Buscar por título | Aparece el libro correspondiente. | Pendiente | Pendiente |
+| T12 | Buscar por autor | Aparecen los libros del autor. | Pendiente | Pendiente |
+| T13 | Buscar en mayúsculas | Se encuentran las coincidencias. | Pendiente | Pendiente |
+| T14 | Buscar un libro inexistente | No se encuentran resultados. | Pendiente | Pendiente |
+
+| T15 | Buscar en minuscula | Se encuentran las coincidencias. | Pendiente | Pendiente |
+| T16 | Buscar un libro | Se encuentran resultados. | Pendiente | Pendiente |
 
 Para cada nueva Milestone, añadir casos de prueba y registrar resultados esperados, obtenidos y PASS/FAIL.
