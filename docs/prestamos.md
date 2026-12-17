@@ -8,3 +8,6 @@ que se registre su devolución.
 
 Se añadirá una opción para consultar los libros prestados
 y sus respectivos prestatarios.
+
+Los préstamos se registran mediante el ID del libro.
+No se permite eliminar un libro mientras esté prestado.
