@@ -41,6 +41,15 @@ public class Biblioteca {
         return true;
     }
 
+    public List<Libro> listarPrestados() {
+        List<Libro> prestados = new ArrayList<>();
+
+        for (Libro libro : libros.values()) {
+            if (!libro.disponible()) {
+                prestados.add(libro);
+            }
+        }
+        return prestados;
     public List<Libro> buscar(String texto) {
     List<Libro> resultados = new ArrayList<>();
     texto = texto.strip().toLowerCase();
